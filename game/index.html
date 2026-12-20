@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwing: Dawn Patrol — a golden-hour archipelago flight game</title>
+<meta name="description" content="Pilot a vintage mail plane across a sunrise archipelago: thread glowing mail-rings, dodge storm cells and sea stacks, and beat the clock to the lighthouse airstrip. Chase view, lit instruments, altitude, speed and heading on the HUD. Keyboard and mouse, plays offline from static files.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1030; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Emberwing: Dawn Patrol. Steer with the mouse or WASD, boost with Shift, barrel roll with Space. Fly through the glowing rings and reach the lighthouse airstrip before the clock runs out."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
