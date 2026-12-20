@@ -1,5 +1,11 @@
 # Emberwing: Dawn Patrol
 
+[![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+![rank](https://make.fun/badge/best-flight-game-20261220-1200/mojizaizai/emberwing-dawn-patrol/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261220-1200/mojizaizai/emberwing-dawn-patrol/reward.svg)
+
+Entered in [Make the best flight game](https://make.fun/bounty/best-flight-game-20261220-1200) on make.fun.
+
 A golden-hour archipelago flight game for the browser. You fly the dawn
 mail run in a cream-and-ember vintage monoplane: 55 seconds on the clock,
 4.7 km of island chain ahead, and a lighthouse airstrip waiting at the far
